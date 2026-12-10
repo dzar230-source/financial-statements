@@ -1,6 +1,17 @@
 import { createRootRoute, HeadContent, Link, Outlet } from "@tanstack/react-router"
 
-export const Route = createRootRoute({ component: RootLayout })
+export const Route = createRootRoute({
+  head: () => ({
+    meta: [{ title: "Financial Statements" }],
+    links: [
+      {
+        rel: "stylesheet",
+        href: "https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:wght@700&family=IBM+Plex+Sans:wght@400;600;700&display=swap",
+      },
+    ],
+  }),
+  component: RootLayout,
+})
 
 function RootLayout() {
   return (
