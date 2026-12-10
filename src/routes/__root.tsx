@@ -33,6 +33,10 @@ function RootLayout() {
               activeProps={{ className: "font-semibold underline decoration-brand underline-offset-8" }}>
               Balance Sheet
             </Link>
+            <Link to="/disclosures" className="text-ink-soft hover:text-ink"
+              activeProps={{ className: "font-semibold underline decoration-brand underline-offset-8" }}>
+              Disclosures
+            </Link>
           </nav>
         </div>
       </header>
