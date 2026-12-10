@@ -2,7 +2,7 @@ import { createRootRoute, HeadContent, Link, Outlet } from "@tanstack/react-rout
 
 export const Route = createRootRoute({
   head: () => ({
-    meta: [{ title: "Financial Statements" }],
+    meta: [{ title: "Kissena Baked Goods" }],
     links: [
       {
         rel: "stylesheet",
