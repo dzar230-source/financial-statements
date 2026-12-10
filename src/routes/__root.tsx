@@ -44,7 +44,7 @@ function RootLayout() {
           </nav>
         </div>
       </header>
-      <main className="flex-1 w-full max-w-4xl mx-auto px-4 py-10">
+      <main className="max-w-4xl mx-auto px-6 py-12">
         <Outlet />
       </main>
       <footer className="border-t border-edge text-sm text-ink-soft">
