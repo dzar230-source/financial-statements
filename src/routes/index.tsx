@@ -13,7 +13,7 @@ function Home() {
       </header>
       <p className="mt-6 text-lg text-ink-soft max-w-2xl">
         Kissena Baked Goods is a bakery in{" "}
-        <a href="https://db-sales-dzar230-source.vercel.app"
+        <a href="https://db-sales-eta.vercel.app"
            target="_blank" rel="noopener noreferrer" className="text-brand underline hover:text-ink">
           Astoria, Queens, New York
         </a>. It sells a wholesale line and accepts custom cake orders, including weddings.
